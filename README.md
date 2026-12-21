@@ -1,6 +1,6 @@
 # HLTH-20046: Formal HIV–Mental Health Integration & Syndemic Suppression Theory (Lean 4)
 
-[![Verify Lean 4](https://github.com/sntntHb/hlth-20046-hiv-mental-health-integration-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20046-hiv-mental-health-integration-lean4/actions/workflows/verify-lean4.yml)
+[![Verify Lean 4](https://github.com/sntntHb/hlth-20046-hiv-mental-health-integration-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20046-hiv-mental-health-integration-lean4/actions/workflows/verify-lean4.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25473236.svg)](https://doi.org/10.5281/zenodo.25473236)
 
 Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) formalization addressing **HLTH-20046** (Sylvia Kaaya, Eddy Eustache, Ilana Lapidos-Salaiz, Seggane Musisi, Christina Psaros, and Lawrence Wissow, *"Grand Challenges: Improving HIV Treatment Outcomes by Integrating Interventions for Co-Morbid Mental Illness"*, *PLOS Medicine*, 10(5): e1001447, May 2013, `doi:10.1371/journal.pmed.1001447`).
 
@@ -16,3 +16,7 @@ Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero externa
 lean -o HIVMentalHealthIntegrationResolution.olean HIVMentalHealthIntegrationResolution.lean
 python3 verify_all.py
 ```
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25473236`](https://doi.org/10.5281/zenodo.25473236)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25473235`](https://doi.org/10.5281/zenodo.25473235)
