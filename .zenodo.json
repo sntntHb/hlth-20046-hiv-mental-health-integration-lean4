@@ -1,0 +1,27 @@
+{
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20046: HLTH-20046: Formal HIV–Mental Health Integration & Syndemic Suppression Theory (Lean 4)",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20046</strong> (Sylvia Kaaya, Eddy Eustache, Ilana Lapidos-Salaiz, Seggane Musisi, Christina Psaros, and Lawrence Wissow, <em>Grand Challenges: Improving HIV Treatment Outcomes by Integrating Interventions for Co-Morbid Mental Illness</em>, <em>PLOS Medicine</em>, 10(5): e1001447, May 2013, DOI: 10.1371/journal.pmed.1001447). It formalizes idealized mathematical structures related to <strong>HLTH-20046: Formal HIV–Mental Health Integration &amp; Syndemic Suppression Theory (Lean 4)</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 6 main theorems are proved: (1) <code>syndemic_viral_suppression_deficit</code> (syndemic viral suppression deficit) establishes <code>v · a0 − popViralSuppression v q a0 a1 = v · q · (a0 − a1) ∧ popViralSuppression v q a0 a1 &lt; v · a0</code>; (2) <code>integrated_care_retention_adherence_supermodularity</code> (integrated care retention adherence supermodularity) establishes <code>(r + dr) · (a + da) − r · a = r · da + a · dr + dr · da ∧ r · da + a · dr &lt; (r + dr) · (a + da) − r · a</code>; (3) <code>integrated_vs_siloed_referral_gain</code> (integrated vs siloed referral gain) establishes <code>popViralSuppression v q a0 (a1 + rhoInt · da) − popViralSuppression v q a0 (a1 + rhoRef · da) = v · q · (rhoInt − rhoRef) · da ∧ popViralSuppression v q a0 (a1 + rhoRef · da) &lt; popViralSuppression v q a0 (a1 + rhoInt · da)</code>; (4) <code>u_equals_u_epidemic_threshold_crossing</code> (u equals u epidemic threshold crossing) establishes <code>hivReff c bU bS V1 − hivReff c bU bS V2 = c · (bU − bS) · (V2 − V1) ∧ hivReff c bU bS V2 &lt; hivReff c bU bS V1 ∧ (hivReff c bU bS V2 &lt; 1 ↔ (c · bU − 1) / (c · (bU − bS)) &lt; V2)</code>; (5) <code>task_shifting_cost_effectiveness_dominance</code> (task shifting cost effectiveness dominance) establishes <code>Ctask / (rhoInt · da) &lt; Cspec / (rhoRef · da)</code>; (6) <code>multi_clinic_suppression_gain</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · Vref i) &lt; finSum (fun i =&gt; N i · Vint i)</code>). A concrete exact-rational witness <code>hiv_mental_health_integration_witness</code> over <code>RatQ</code> verifies <code>c = 3, bU = 1, bS = 0, v = 9/10, q = 2/5, a0 = 4/5, a1 = 2/5, da = 2/5, rhoRef = 1/4, rhoInt = 3/4, Vref = popViralSuppression v q a0 (a1 + rhoRef·da), Vint = popViralSuppression v q a0 (a1 + rhoInt·da)</code> satisfying <code>(1 : RatQ) &lt; hivReff c bU bS Vref ∧ hivReff c bU bS Vint &lt; (1 : RatQ)</code>.</p><p>All proofs are machine-checked in <code>HIVMentalHealthIntegrationResolution.lean</code> (1,280 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20046-hiv-mental-health-integration-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "public health",
+    "hlth",
+    "hiv",
+    "mental",
+    "health"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1371/journal.pmed.1001447",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}

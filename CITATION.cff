@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "Pure Lean 4 Formal Resolution of HLTH-20046: Integrating Mental Illness Interventions into HIV Care, Syndemic Viral Suppression, and U=U Threshold Crossing"
+title: "Lean 4 Mathematical Model Formalization for HLTH-20046: HLTH-20046: Formal HIV–Mental Health Integration & Syndemic Suppression Theory (Lean 4)"
 message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
 type: software
 authors:
-  - alias: sntntHb
-    name: sntntHb
+  - family-names: "Takeyama"
+    given-names: "Keito"
 repository-code: "https://github.com/sntntHb/hlth-20046-hiv-mental-health-integration-lean4"
 license: MIT
 version: "1.0.0"
